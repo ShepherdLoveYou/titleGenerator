@@ -12,6 +12,10 @@
 
 ## 快速开始
 
+**在线版**：<https://shepherdloveyou.github.io/titleGenerator/> —— 打开浏览器就能用，无需安装。
+
+想在本地运行：
+
 ```
 git clone https://github.com/ShepherdLoveYou/titleGenerator.git
 cd titleGenerator
@@ -38,9 +42,9 @@ cd titleGenerator
 - 导出 SVG 文件不嵌入字体，对方机器需有相同字体才能正确显示
 - 导出 PNG 总是带正确字体（在浏览器渲染后栅格化）
 
-## 截图
+## 在线预览
 
-> 待补充
+仓库里没有附带截图，想看实际界面直接打开在线版：<https://shepherdloveyou.github.io/titleGenerator/>
 
 ## License
 
